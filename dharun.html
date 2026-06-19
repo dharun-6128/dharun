@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dharun — Placement Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-bg"></div>
+
+  <header class="topbar">
+    <div class="container navwrap">
+      <div class="brand">
+        <div class="avatar">D</div>
+        <div>
+          <h1>Dharun</h1>
+          <span class="muted">B.Tech — Placement Portfolio</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="hero glass">
+      <div class="hero-left">
+        <h2>Hello — I’m <span class="accent">Dharun</span></h2>
+        <p class="lead">B.Tech student seeking placement — passionate about building scalable software, data-driven products, and clean engineering solutions.</p>
+        <div class="cta">
+          <button onclick="downloadResume()" class="btn">Download Resume</button>
+          <a href="#contact" class="btn ghost">Contact</a>
+        </div>
+        <ul class="quicklist">
+          <li><strong>Degree:</strong> B.Tech</li>
+          <li><strong>Years:</strong> Final year / Placement seeking</li>
+          <li><strong>Location:</strong> (Add your city)</li>
+        </ul>
+      </div>
+      <div class="hero-right">
+        <div class="profile-pic glass">
+          <div class="photo-placeholder">Photo</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="glass section">
+      <h3>About Me</h3>
+      <p>I am a motivated B.Tech student with strong fundamentals in software engineering, algorithms, and system design. I enjoy building projects end-to-end and learning new technologies. I communicate well with teammates and focus on writing maintainable, tested code.</p>
+      <p><strong>Placement objective:</strong> To secure a role where I can apply my software development skills, contribute to meaningful products, and grow under experienced engineers.</p>
+    </section>
+
+    <section id="education" class="glass section">
+      <h3>Education</h3>
+      <div class="cardgrid">
+        <div class="card">
+          <h4>B.Tech</h4>
+          <p><strong>Institution:</strong> (Add university name)</p>
+          <p><strong>Year:</strong> (Batch years)</p>
+          <p><strong>Relevant coursework:</strong> Data Structures, DBMS, Operating Systems, Networking, Machine Learning</p>
+          <p><strong>CGPA:</strong> (Add if comfortable)</p>
+        </div>
+        <div class="card">
+          <h4>Certifications</h4>
+          <ul>
+            <li>Certificate 1 — (e.g., AWS / Google Cloud / Coursera)</li>
+            <li>Certificate 2 — (e.g., Data Science / Web Dev)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="glass section">
+      <h3>Projects</h3>
+      <div class="cardgrid projects">
+        <article class="card project">
+          <h4>Project One — Title</h4>
+          <p>Short summary: What it does, technologies used (e.g., React, Node.js, Flask, PostgreSQL).</p>
+          <p><strong>Impact:</strong> (e.g., reduced latency, automated a process, used by X users)</p>
+          <p><a href="#">GitHub / Demo</a></p>
+        </article>
+
+        <article class="card project">
+          <h4>Project Two — Title</h4>
+          <p>Short summary and technologies.</p>
+          <p><strong>Impact:</strong> (numbers if available)</p>
+        </article>
+
+        <article class="card project">
+          <h4>Project Three — Title</h4>
+          <p>Short summary and technologies.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="glass section">
+      <h3>Skills</h3>
+      <div class="skillgrid">
+        <div class="skill">
+          <label>Programming</label>
+          <div class="bar"><span style="width:90%">90%</span></div>
+        </div>
+        <div class="skill">
+          <label>Data Structures & Algorithms</label>
+          <div class="bar"><span style="width:85%">85%</span></div>
+        </div>
+        <div class="skill">
+          <label>Web Development</label>
+          <div class="bar"><span style="width:80%">80%</span></div>
+        </div>
+        <div class="skill">
+          <label>Databases</label>
+          <div class="bar"><span style="width:75%">75%</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="glass section">
+      <h3>Internships / Experience</h3>
+      <div class="cardgrid">
+        <div class="card">
+          <h4>Internship / Role</h4>
+          <p><strong>Company:</strong> (Add company)</p>
+          <p><strong>Duration:</strong> (e.g., Jun 2024 — Aug 2024)</p>
+          <p>Short bullet: what you built and the impact.</p>
+        </div>
+        <div class="card">
+          <h4>Achievement</h4>
+          <ul>
+            <li>Won X hackathon / placed in top Y%</li>
+            <li>Published a paper / contributed to open-source</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="glass section contact">
+      <h3>Contact</h3>
+      <p>If you'd like to get in touch for placements or interviews, email me at <a href="mailto:your-email@example.com">your-email@example.com</a> or connect on LinkedIn.</p>
+      <p><strong>Achievement:</strong> Passed IAS examination — see printable sample certificate (not official): <a href="certificate.html">Open certificate</a>.</p>
+      <div class="contact-actions">
+        <a class="btn" href="mailto:your-email@example.com">Email Me</a>
+        <a class="btn ghost" href="#">LinkedIn</a>
+        <a class="btn" href="certificate.html">Download Certificate</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Dharun — Placement Portfolio • Built with glass design</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
